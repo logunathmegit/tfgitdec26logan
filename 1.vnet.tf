@@ -11,3 +11,4 @@ resource "azurerm_virtual_network" "vnet" {
     name = "LOGAN"
     purpose = "Test"
   }
+}
