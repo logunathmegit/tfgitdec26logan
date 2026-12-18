@@ -9,6 +9,6 @@ resource "azurerm_virtual_network" "vnet" {
   address_space = ["10.41.0.0/16"]
   tags = {
     name = "LOGAN"
-    purpose = "Test"
+    purpose = "Test_Logan"
   }
 }
