@@ -1,13 +1,13 @@
 
 provider "azurerm" {
     features{}
-    
-resource "azurerm_network_security_group" "webnsg" {
-  name = "webnsg41"
+
+resource "azurerm_virtual_network" "vnet" {
+  name = "vnet41lOGAN"
   resource_group_name = "TCS-TF-Labs"
   location = "centralindia"
+  address_space = ["10.41.0.0/16"]
   tags = {
-    purpose = "Test nsg"
-    Name = "logantcs"
-    env = "Prod"
+    name = "LOGAN"
+    purpose = "Test"
   }
